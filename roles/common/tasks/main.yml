@@ -12,6 +12,6 @@
 
 
 - name: Node Exporter Installation
-  anisible.builtin.import_role:
+  ansible.builtin.import_role:
     name: common
     tasks_from: node-exporter
